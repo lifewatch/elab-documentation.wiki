@@ -1,1 +1,1 @@
-Copyright (c) LifeWatch BE 2023
+(c) 2023 LifeWatch BE 
